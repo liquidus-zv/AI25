@@ -1,0 +1,104 @@
+{
+  "start": {
+    "title": "Where are you experiencing handling issues?",
+    "options": {
+      "1": ["Corner Entry", "entry"],
+      "2": ["Mid Corner", "mid"],
+      "3": ["Corner Exit", "exit"],
+      "4": ["Return to Main Menu", "exit"]
+    }
+  },
+
+  "entry": {
+    "title": "Corner Entry Issues",
+    "options": {
+      "1": ["Understeer on entry", "entry_understeer"],
+      "2": ["Oversteer on entry", "entry_oversteer"],
+      "3": ["Back", "start"]
+    }
+  },
+
+  "entry_understeer": {
+    "title": "Corner Entry Understeer",
+    "solution": "Causes: Excessive entry speed, late braking, or front tires overloaded. Driving Solutions: Brake earlier and more smoothly, trail brake gently, reduce steering angle. Setup Solutions: Increase front tire pressure slightly, add more front camber, soften front anti-roll bar or stiffen rear anti-roll bar. Aero Solutions: Increase front wing/downforce, reduce rear wing slightly.",
+    "factors": {
+      "track_conditions": "Wet reduces front grip more; cold tires reduce overall grip; uneven surface increases unpredictability.",
+      "tire_wear": "Heavily worn front tires worsen understeer — consider fresh fronts or rotate tires.",
+      "temperature": "High track temperature can reduce grip; adjust pressures accordingly."
+    },
+    "options": {}
+  },
+
+  "entry_oversteer": {
+    "title": "Corner Entry Oversteer",
+    "solution": "Causes: Aggressive turn-in or too much brake bias to the rear. Driving Solutions: Smooth steering input, adjust brake balance forward, avoid lifting throttle abruptly while turning. Setup Solutions: Reduce rear brake bias, soften rear suspension, increase rear tire pressure slightly. Aero Solutions: Increase rear wing/downforce, reduce front wing if excessive.",
+    "factors": {
+      "track_conditions": "Low-grip surfaces amplify oversteer risk; wet roads may cause snap oversteer.",
+      "tire_wear": "Worn rear tires reduce bite — replace or rebalance tire setup.",
+      "temperature": "Cold rear tires are more prone to sliding; warm them before pushing hard."
+    },
+    "options": {}
+  },
+
+  "mid": {
+    "title": "Mid-Corner Issues",
+    "options": {
+      "1": ["Understeer mid-corner", "mid_understeer"],
+      "2": ["Oversteer mid-corner", "mid_oversteer"],
+      "3": ["Back", "start"]
+    }
+  },
+
+  "mid_understeer": {
+    "title": "Mid-Corner Understeer",
+    "solution": "Causes: Too much steering angle or throttle pushing car wide. Driving Solutions: Reduce steering lock, ease throttle, focus on smoother weight transfer. Setup Solutions: Increase front negative camber, stiffen rear anti-roll bar, soften front springs. Aero Solutions: Add front downforce, reduce rear wing to balance.",
+    "factors": {
+      "track_conditions": "Bumpy mid-corner sections can reduce front grip — soften setup or slow approach.",
+      "tire_wear": "Uneven wear reduces contact patch — inspect camber/pressure settings.",
+      "temperature": "Overheated front tires can lose grip mid-corner; consider cooling or compound change."
+    },
+    "options": {}
+  },
+
+  "mid_oversteer": {
+    "title": "Mid-Corner Oversteer",
+    "solution": "Causes: Rear tires overloaded or throttle lift-off shifting weight forward. Driving Solutions: Apply steady throttle, avoid sudden lift, gently countersteer if needed. Setup Solutions: Reduce rear negative camber, soften rear anti-roll bar, stiffen front suspension slightly. Aero Solutions: Increase rear wing/downforce, reduce front wing if excessive.",
+    "factors": {
+      "track_conditions": "Oil, dust, or debris mid-corner can trigger unexpected slides; be cautious.",
+      "tire_wear": "Hot-spotted or glazed rear tires are more likely to break traction.",
+      "temperature": "Cold ambient temps make tires take longer to reach optimal grip; warm them first."
+    },
+    "options": {}
+  },
+
+  "exit": {
+    "title": "Corner Exit Issues",
+    "options": {
+      "1": ["Understeer on exit", "exit_understeer"],
+      "2": ["Oversteer on exit", "exit_oversteer"],
+      "3": ["Back", "start"]
+    }
+  },
+
+  "exit_understeer": {
+    "title": "Corner Exit Understeer",
+    "solution": "Causes: Too much throttle unloading the front tires. Driving Solutions: Apply throttle progressively, straighten steering before full power. Setup Solutions: Lower rear ride height slightly, increase front tire grip with pressure/camber, stiffen rear suspension. Aero Solutions: Add more front wing/downforce, trim rear wing if possible.",
+    "factors": {
+      "track_conditions": "Wet exits especially reduce front grip when accelerating — be progressive on throttle.",
+      "tire_wear": "Front wear or flat-spotting from lockups reduces steering grip under power.",
+      "temperature": "High rear tire temperature can induce traction loss on exit; manage heating."
+    },
+    "options": {}
+  },
+
+  "exit_oversteer": {
+    "title": "Corner Exit Oversteer",
+    "solution": "Causes: Rear tires lose grip under power. Driving Solutions: Smooth throttle application, avoid excessive steering correction. Setup Solutions: Soften rear suspension, reduce rear tire pressure slightly, increase rear downforce if available. Aero Solutions: Add rear wing/downforce, reduce front wing to shift balance rearward.",
+    "factors": {
+      "track_conditions": "Low grip exits (wet, sand) will visibly increase oversteer risk under acceleration.",
+      "tire_wear": "Rear tire degradation produces unpredictable slide — consider fresher rubber.",
+      "temperature": "Overheating rear tires reduce traction; adjust camber/pressure to control temps."
+    },
+    "options": {}
+  }
+}

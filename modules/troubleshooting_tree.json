@@ -1,0 +1,648 @@
+{
+  "start": {
+    "title": "What's happening with your vehicle?",
+    "options": {
+      "1": ["Won't Start", "wont_start"],
+      "2": ["Strange Noises", "strange_noises"],
+      "3": ["Warning Lights", "warning_lights"],
+      "4": ["Brake Issues", "brake_issues"],
+      "5": ["Steering/Handling", "steering_problems"],
+      "6": ["Engine Performance", "engine_performance"],
+      "7": ["Electrical Issues", "electrical_issues"],
+      "8": ["Transmission Issues", "transmission_issues"],
+      "9": ["Tire Issues", "tire_issues"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "wont_start": {
+    "title": "What happens when you try to start the engine?",
+    "options": {
+      "1": ["Nothing, completely dead", "dead_battery"],
+      "2": ["Clicking sound but won't start", "clicking_battery"],
+      "3": ["Engine cranks but won't fire", "cranks_no_start"],
+      "4": ["Starts but then dies immediately", "starts_then_dies"],
+      "5": ["Single click but no crank", "single_click"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "dead_battery": {
+    "title": "BATTERY ISSUE - COMPLETELY DEAD",
+    "solution": "Your battery is likely completely discharged.\n\nIMMEDIATE ACTION:\n1. Try jump-starting your vehicle\n2. Check battery terminals for corrosion\n3. Ensure terminals are tight and clean\n\nIF JUMP-START WORKS:\n- Drive for at least 30 minutes\n- Have battery and charging system tested\n\nIF JUMP-START DOESN'T WORK:\n- May have faulty alternator or starter\n- Professional diagnosis recommended",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "clicking_battery": {
+    "title": "WEAK BATTERY OR POOR CONNECTION",
+    "solution": "Clicking indicates your battery has power to activate the solenoid, but not enough to crank the engine.\n\nPOSSIBLE CAUSES:\n- Weak battery\n- Corroded or loose terminals\n- Faulty starter motor\n\nACTION:\n1. Clean terminals\n2. Jump start\n3. Load test battery\n\nIf issue persists, replace battery or starter.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  }
+  ,
+  "strange_noises": {
+    "title": "Where is the noise coming from?",
+    "options": {
+      "1": ["Engine area", "engine_noises"],
+      "2": ["Brakes/wheels", "brake_noises"],
+      "3": ["Underneath the car", "undercarriage_noises"],
+      "4": ["Inside the cabin", "interior_noises"],
+      "5": ["When turning", "turning_noises"],
+      "6": ["When accelerating", "acceleration_noises"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "engine_noises": {
+    "title": "What kind of engine noise are you hearing?",
+    "options": {
+      "1": ["Squealing when starting or accelerating", "squealing_belt"],
+      "2": ["Knocking or pinging", "engine_knocking"],
+      "3": ["Hissing or sizzling", "hissing_noise"],
+      "4": ["Grinding when starting", "starter_grinding"],
+      "5": ["Ticking or tapping", "ticking_noise"],
+      "6": ["Rattling", "rattling_noise"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "squealing_belt": {
+    "title": "SERPENTINE BELT ISSUE",
+    "solution": "Squealing usually indicates a loose, worn, or misaligned serpentine belt.\n\nCONCERNS:\n- Can affect power steering, alternator, AC, water pump\n\nACTION:\n1. Inspect belt for cracks or glazing\n2. Check tension (should have ~1/2 inch play)\n3. Replace if worn\n\nReplace belts every 60,000–100,000 miles.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  }
+  ,
+  "warning_lights": {
+    "title": "Which warning light is on?",
+    "options": {
+      "1": ["Check Engine", "check_engine"],
+      "2": ["Oil Pressure", "oil_light"],
+      "3": ["Brake System", "brake_light"],
+      "4": ["Battery/Charging", "battery_light"],
+      "5": ["ABS", "abs_light"],
+      "6": ["Airbag", "airbag_light"],
+      "7": ["Tire Pressure", "tpms_light"],
+      "8": ["Temperature", "temp_light"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "check_engine": {
+    "title": "CHECK ENGINE LIGHT",
+    "solution": "The check engine light can signal anything from a loose gas cap to serious engine issues.\n\nSOLID LIGHT:\n- Diagnose soon\n\nFLASHING LIGHT:\nIMMEDIATE ATTENTION – Severe misfire\n\nCOMMON CAUSES:\n- Loose gas cap\n- Faulty O2 sensor\n- Misfiring spark plug or coil\n- Bad catalytic converter\n\nRECOMMENDED:\n1. Tighten gas cap\n2. Get free scan at auto parts store\n3. Use code to determine next steps",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "oil_light": {
+    "title": "OIL PRESSURE WARNING - IMPORTANT SAFETY ISSUE",
+    "solution": "STOP DRIVING IMMEDIATELY! \n\nLow oil pressure means there is no engine lubrication = engine damage within minutes.\n\nACTION:\n1. Pull over & shut off engine\n2. Check oil level\n3. Add oil if low\n\nIF LEVEL IS NORMAL:\n- Tow the car\n- Suspect oil pump or sensor failure",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_issues": {
+    "title": "What brake problem are you experiencing?",
+    "options": {
+      "1": ["Brake pedal feels soft or spongy", "soft_brakes"],
+      "2": ["Brake pedal vibrates when braking", "brake_vibration"],
+      "3": ["Grinding noise when braking", "brake_grinding"],
+      "4": ["Car pulls to one side when braking", "brake_pulling"],
+      "5": ["Brake pedal goes to floor", "brake_pedal_floor"],
+      "6": ["Squeaking noise when braking", "brake_squeaking"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_grinding": {
+    "title": "BRAKE GRINDING - IMPORTANT SAFETY ISSUE",
+    "solution": "GRINDING BRAKES = METAL ON METAL\n\nCAUSE:\n- Worn out pads\n- Rotors being damaged\n\nACTION:\n1. Stop driving unless necessary\n2. Replace pads & likely rotors\n3. Seek immediate repair",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  }
+  ,
+  "engine_performance": {
+    "title": "What engine performance issue are you having?",
+    "options": {
+      "1": ["Rough idle", "rough_idle"],
+      "2": ["Hesitation or stumbling during acceleration", "acceleration_hesitation"],
+      "3": ["Loss of power", "loss_of_power"],
+      "4": ["Stalling", "stalling"],
+      "5": ["Poor fuel economy", "poor_mileage"],
+      "6": ["Black smoke from exhaust", "black_smoke"],
+      "7": ["White smoke from exhaust", "white_smoke"],
+      "8": ["Blue smoke from exhaust", "blue_smoke"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "rough_idle": {
+    "title": "ROUGH IDLE ISSUES",
+    "solution": "A rough idle can feel like shaking, vibration, or fluctuating RPMs while stopped.\n\nCOMMON CAUSES:\n1. Dirty or faulty spark plugs\n2. Clogged fuel injectors\n3. Dirty air filter\n4. Vacuum leaks\n5. Dirty throttle body\n6. Faulty oxygen sensors\n7. Failing ignition coils\n\nTROUBLESHOOTING:\n- Check air filter and replace if dirty\n- Use fuel injector cleaner\n- Inspect and replace spark plugs as needed\n- Check for vacuum leaks\n\nIf persistent, seek professional diagnosis.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "acceleration_hesitation": {
+    "title": "ACCELERATION HESITATION OR STUMBLING",
+    "solution": "Your vehicle hesitates or stumbles when you press the gas.\n\nCAUSES:\n- Dirty fuel filter\n- Faulty spark plugs or ignition coils\n- Throttle body issues\n- Fuel delivery problems\n\nWHAT TO DO:\n- Replace fuel filter\n- Inspect/replace spark plugs and coils\n- Clean throttle body\n- Get fuel system checked",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "loss_of_power": {
+    "title": "LOSS OF POWER",
+    "solution": "Your vehicle feels sluggish or weak.\n\nPOSSIBLE CAUSES:\n- Clogged air filter\n- Fuel system problems\n- Exhaust restrictions\n- Transmission issues\n\nRECOMMENDATIONS:\n- Replace air filter\n- Inspect fuel system\n- Check exhaust system\n- Consult mechanic if unresolved",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "stalling": {
+    "title": "ENGINE STALLING",
+    "solution": "Your engine stops running unexpectedly.\n\nCAUSES:\n- Faulty fuel pump\n- Vacuum leaks\n- Ignition problems\n- Sensor failures\n\nTROUBLESHOOTING:\n- Check fuel pump operation\n- Inspect vacuum hoses\n- Test ignition components\n- Scan for error codes",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "poor_mileage": {
+    "title": "POOR FUEL ECONOMY",
+    "solution": "Your vehicle uses more fuel than usual.\n\nCOMMON CAUSES:\n- Underinflated tires\n- Dirty air filter\n- Faulty oxygen sensors\n- Fuel injector issues\n\nWHAT TO CHECK:\n- Tire pressure\n- Replace air filter\n- Diagnostic scan for sensor issues\n- Fuel injector cleaning",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "black_smoke": {
+    "title": "BLACK SMOKE FROM EXHAUST",
+    "solution": "Black smoke indicates excessive fuel burning.\n\nCAUSES:\n- Clogged air filter\n- Faulty fuel injectors\n- Malfunctioning sensors\n\nACTION:\n- Replace air filter\n- Inspect fuel injectors\n- Scan for errors",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "white_smoke": {
+    "title": "WHITE SMOKE FROM EXHAUST",
+    "solution": "White smoke may indicate coolant burning.\n\nCAUSES:\n- Head gasket leak\n- Cracked engine block\n\nRECOMMENDATION:\n- Check coolant level\n- Seek professional repair immediately",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "blue_smoke": {
+    "title": "BLUE SMOKE FROM EXHAUST",
+    "solution": "Blue smoke means oil is burning.\n\nCAUSES:\n- Worn valve seals\n- Piston ring wear\n\nWHAT TO DO:\n- Get engine inspected and repaired",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  }
+  ,
+  "maintenance_reminders": {
+    "title": "MAINTENANCE REMINDERS",
+    "solution": "Regular maintenance prevents most common car problems:\n\nTIRE MAINTENANCE:\n- Check pressure monthly (including spare)\n- Rotate every 6,000-8,000 miles\n- Inspect for wear and damage regularly\n\nFLUID CHECKS (Monthly):\n- Engine oil\n- Coolant\n- Brake fluid\n- Power steering fluid\n- Windshield washer fluid\n\nREGULAR SERVICE INTERVALS:\n- Oil change: Every 3,000-7,500 miles (check manual)\n- Air filter: Every 15,000-30,000 miles\n- Cabin air filter: Every 15,000-25,000 miles\n- Spark plugs: Every 30,000-100,000 miles\n- Timing belt: Every 60,000-100,000 miles\n- Brake fluid flush: Every 2 years\n- Coolant flush: Every 30,000-50,000 miles\n\nAlways consult your vehicle's owner manual for specific maintenance schedules.",
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "tire_issues": {
+    "title": "What tire problem are you experiencing?",
+    "options": {
+      "1": ["Flat tire", "flat_tire"],
+      "2": ["Uneven wear", "uneven_wear"],
+      "3": ["Vibration while driving", "tire_vibration"],
+      "4": ["Low tire pressure warning", "tpms_light"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "flat_tire": {
+    "title": "FLAT TIRE",
+    "solution": "If you have a flat tire:\n\n1. Pull over safely away from traffic\n2. Use your spare tire and jack to replace the flat\n3. Inspect the tire for punctures or damage\n4. Repair or replace the tire as soon as possible\n\nIf unsure or unsafe, call roadside assistance.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "uneven_wear": {
+    "title": "UNEVEN TIRE WEAR",
+    "solution": "Uneven tire wear can be caused by:\n\n- Improper wheel alignment\n- Incorrect tire pressure\n- Worn suspension components\n\nACTION:\n- Get a wheel alignment\n- Check and adjust tire pressures\n- Inspect suspension and replace worn parts",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "tire_vibration": {
+    "title": "TIRE VIBRATION WHILE DRIVING",
+    "solution": "Vibration can be due to:\n\n- Unbalanced tires\n- Damaged tires\n- Worn suspension parts\n\nWHAT TO DO:\n- Have tires balanced\n- Inspect tires for damage\n- Check suspension components",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "tpms_light": {
+    "title": "TIRE PRESSURE MONITORING SYSTEM (TPMS) LIGHT",
+    "solution": "The TPMS light indicates one or more tires have low pressure.\n\nACTION:\n- Check tire pressures and inflate to recommended levels\n- Inspect tires for punctures\n- Reset TPMS system if needed",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  }
+  ,
+  "electrical_issues": {
+    "title": "What electrical issue are you experiencing?",
+    "options": {
+      "1": ["Battery won't charge", "battery_charging_issue"],
+      "2": ["Fuses keep blowing", "fuse_issues"],
+      "3": ["Lights flickering or dim", "lighting_issues"],
+      "4": ["Power windows or locks not working", "power_accessories"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "battery_charging_issue": {
+    "title": "BATTERY WON'T CHARGE",
+    "solution": "If your battery won't charge:\n\n- Check alternator belt for wear or looseness\n- Test alternator output with a multimeter\n- Inspect battery terminals and cables\n\nIf alternator or battery is faulty, replacement is necessary.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "fuse_issues": {
+    "title": "FUSES KEEP BLOWING",
+    "solution": "Repeated fuse blowing indicates:\n\n- Short circuits\n- Faulty wiring\n- Defective components\n\nACTION:\n- Inspect wiring harnesses for damage\n- Replace faulty components\n- Consult a professional if unsure",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "lighting_issues": {
+    "title": "LIGHTS FLICKERING OR DIM",
+    "solution": "Flickering or dim lights may be caused by:\n\n- Loose or corroded battery terminals\n- Failing alternator\n- Bad ground connections\n\nCheck and clean terminals and grounds; test alternator function.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "power_accessories": {
+    "title": "POWER WINDOWS OR LOCKS NOT WORKING",
+    "solution": "Issues with power accessories can be due to:\n\n- Blown fuses\n- Faulty switches\n- Wiring problems\n\nTest fuses and switches; inspect wiring harness.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "transmission_issues": {
+    "title": "What transmission issue are you experiencing?",
+    "options": {
+      "1": ["Delayed engagement", "delayed_engagement"],
+      "2": ["Slipping gears", "slipping_gears"],
+      "3": ["Transmission fluid leak", "fluid_leak"],
+      "4": ["Grinding or shaking", "transmission_grinding"],
+      "5": ["Warning light on", "transmission_warning"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "delayed_engagement": {
+    "title": "DELAYED ENGAGEMENT",
+    "solution": "Delayed engagement means the vehicle hesitates to move after selecting drive or reverse.\n\nPossible causes:\n- Low or dirty transmission fluid\n- Worn clutch (manual transmission)\n- Transmission valve body issues\n\nRecommended:\n- Check and change transmission fluid\n- Get professional inspection",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "slipping_gears": {
+    "title": "SLIPPING GEARS",
+    "solution": "Gear slipping means the transmission changes gears unexpectedly or loses power.\n\nCommon causes:\n- Low or dirty transmission fluid\n- Worn clutches or bands\n- Faulty solenoids\n\nSeek professional diagnosis and repair.",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "fluid_leak": {
+    "title": "TRANSMISSION FLUID LEAK",
+    "solution": "Transmission fluid leaks can cause serious damage if not fixed.\n\nLook for red or brown fluid spots under vehicle.\n\nCheck seals and gaskets; repair leaks ASAP.\n\nDo not drive extensively with leaks.",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "transmission_grinding": {
+    "title": "GRINDING OR SHAKING",
+    "solution": "Grinding noises or shaking during gear shifts indicate transmission problems.\n\nCould be worn gears, low fluid, or mechanical failure.\n\nHave inspected by professional immediately.",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "transmission_warning": {
+    "title": "TRANSMISSION WARNING LIGHT",
+    "solution": "Transmission warning light means the system has detected a fault.\n\nScan for diagnostic codes to identify issue.\n\nAvoid heavy driving; get inspected promptly.",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "cranks_no_start": {
+    "title": "ENGINE CRANKS BUT WON'T START",
+    "solution": "Your engine is turning over but not firing up.\n\nCOMMON CAUSES:\n- No fuel pressure (fuel pump issue)\n- Faulty spark plugs or ignition coils\n- Timing issue\n- Bad sensors (crank/camshaft position)\n\nACTION:\n1. Check for fuel smell when cranking\n2. Listen for spark plug firing\n3. Get diagnostic scan\n4. Replace faulty components as needed",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "starts_then_dies": {
+    "title": "STARTS BUT DIES IMMEDIATELY",
+    "solution": "Vehicle starts then stalls within seconds.\n\nCAUSES:\n- Fuel pressure regulator issue\n- Vacuum leak\n- Dirty fuel filter\n- Faulty idle control valve\n- Bad MAF or O2 sensor\n\nTROUBLESHOOTING:\n1. Check for vacuum leaks\n2. Replace fuel filter\n3. Clean idle control valve\n4. Get sensor diagnostic scan",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "single_click": {
+    "title": "SINGLE CLICK - STARTER OR BATTERY ISSUE",
+    "solution": "One click followed by nothing indicates:\n\n- Severely discharged battery\n- Bad starter solenoid\n- Loose/corroded battery terminals\n\nACTION:\n1. Check and clean battery terminals\n2. Try jump start\n3. If no click after jump, check starter\n4. May need battery or starter replacement",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_noises": {
+    "title": "BRAKE AND WHEEL NOISES",
+    "solution": "Common brake and wheel area noises include grinding, squeaking, or creaking.\n\nCOMMON CAUSES:\n- Worn brake pads\n- Damaged rotors\n- Caliper issues\n- Wheel bearing wear\n\nSEEK REPAIR IF YOU HEAR:\n- Grinding: Pads completely worn (metal-on-metal)\n- Squeaking: Worn pads or cold moisture\n- Creaking: Caliper or suspension issue",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "undercarriage_noises": {
+    "title": "NOISES FROM UNDERNEATH CAR",
+    "solution": "Noises from under the vehicle could indicate:\n\n- Transmission or differential issues\n- Catalytic converter damage\n- Exhaust system problems\n- Suspension component wear\n- Shield rattle\n\nHave inspected to identify source and severity.",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "interior_noises": {
+    "title": "INTERIOR CABIN NOISES",
+    "solution": "Interior noises are typically not safety-critical but annoying.\n\nCOMMON CAUSES:\n- Loose trim panels\n- Worn door seals\n- Loose interior components\n- Dashboard rattle\n\nACTION:\n- Locate and secure loose panels\n- Inspect seals and weatherstripping\n- Use felt or foam to dampen rattles",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "turning_noises": {
+    "title": "NOISES WHEN TURNING",
+    "solution": "Noises that occur during turns often indicate:\n\n- Worn wheel bearings\n- CV joint problems (clicking)\n- Differential issues\n- Suspension component wear\n\nACTION:\n- Note type of sound (clicking, grinding, clunking)\n- Get suspension and drivetrain inspected",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "acceleration_noises": {
+    "title": "NOISES DURING ACCELERATION",
+    "solution": "Noises that occur when accelerating suggest:\n\n- Engine knock (low-octane fuel)\n- Transmission issues\n- Exhaust system leak\n- Intake manifold problems\n\nACTION:\n- Try premium fuel and see if knock stops\n- Inspect exhaust for leaks\n- Get diagnostic scan for transmission codes",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "engine_knocking": {
+    "title": "ENGINE KNOCK OR PINGING",
+    "solution": "Engine knock is a metallic pinging sound under acceleration.\n\nCAUSES:\n- Fuel octane too low\n- Carbon buildup\n- Faulty spark plugs\n- Ignition timing issue\n- Engine overheating\n\nSOLUTIONS:\n1. Use premium fuel (87→91+ octane)\n2. Use fuel system cleaner\n3. Replace worn spark plugs\n4. Check cooling system\n5. Get professional diagnosis if persists",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "hissing_noise": {
+    "title": "HISSING OR SIZZLING NOISE",
+    "solution": "Hissing/sizzling usually indicates:\n\n- Coolant leak (hissing when hot)\n- Air leak in intake\n- Damaged belts\n- Electrical short\n\nACTION:\n1. DO NOT touch hot engine\n2. Let engine cool\n3. Check coolant level\n4. Inspect hoses for leaks\n5. Check belt condition",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "starter_grinding": {
+    "title": "GRINDING WHEN STARTING",
+    "solution": "Grinding noise during startup suggests:\n\n- Worn starter motor\n- Damaged flywheel (manual) or ring gear (automatic)\n- Bent starter shaft\n\nACTION:\n- Replace starter motor\n- Inspect flywheel/ring gear for damage\n- Professional repair recommended",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "ticking_noise": {
+    "title": "TICKING OR TAPPING NOISE",
+    "solution": "Ticking/tapping in engine area can be:\n\n- Valve train noise (common in some vehicles)\n- Bearing wear\n- Carbon buildup\n- Exhaust heat shield\n\nACTION:\n- Note if noise is consistent or load-dependent\n- Check oil level and quality\n- Use quality oil and fuel additive\n- Professional diagnosis if severe",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "rattling_noise": {
+    "title": "ENGINE RATTLING NOISE",
+    "solution": "Rattling can indicate:\n\n- Loose heat shield\n- Worn engine mounts\n- Exhaust system damage\n- Internal engine damage (rare)\n\nACTION:\n- Inspect for loose components\n- Check engine mounts\n- Inspect exhaust system\n- Get professional evaluation if noise is internal",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "soft_brakes": {
+    "title": "SOFT OR SPONGY BRAKE PEDAL",
+    "solution": "A soft pedal indicates air in brake lines or brake fluid issue.\n\nCAUSES:\n- Air in brake system\n- Low brake fluid\n- Worn brake pads\n- Failing brake master cylinder\n\nACTION:\n1. Check brake fluid level immediately\n2. Bleed brake system\n3. Replace worn pads\n4. Professional repair if problem persists",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_vibration": {
+    "title": "BRAKE PEDAL VIBRATION WHEN BRAKING",
+    "solution": "Vibration or pulsing in brake pedal indicates:\n\n- Worn or warped rotors\n- Uneven brake pad wear\n- Caliper sticking\n\nACTION:\n- Replace brake pads and have rotors turned/replaced\n- Inspect calipers for sticking\n- Bleed system if needed",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_pulling": {
+    "title": "CAR PULLS WHEN BRAKING",
+    "solution": "Vehicle pulls to one side during braking.\n\nCAUSES:\n- Uneven brake pad wear\n- Sticking caliper on one side\n- Damaged brake hose\n\nACTION:\n- Replace brake pads (both sides)\n- Inspect and service calipers\n- Check brake hoses for damage",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_pedal_floor": {
+    "title": "BRAKE PEDAL GOES TO FLOOR - CRITICAL SAFETY",
+    "solution": "EMERGENCY BRAKE FAILURE\n\nPEDAL GOES TO FLOOR = NO BRAKING POWER\n\nCAUSES:\n- Complete brake fluid loss\n- Master cylinder failure\n- Total system failure\n\nIMMEDIATE ACTION:\n1. Pump brakes multiple times\n2. Use parking brake\n3. DO NOT DRIVE\n4. Call for tow truck\n5. Contact emergency services if needed",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "brake_squeaking": {
+    "title": "BRAKE SQUEAKING",
+    "solution": "Brake squeaking is usually not dangerous but annoying.\n\nCAUSES:\n- Moisture or dust on pads/rotors\n- Worn pads nearing replacement\n- Missing shims\n- Cold conditions\n\nSOLUTIONS:\n- Brake pads will self-clean after use\n- Replace pads if near wear indicator\n- Add shims if missing\n- Usually resolves on its own",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "steering_problems": {
+    "title": "What steering or handling issue are you experiencing?",
+    "options": {
+      "1": ["Steering wheel is hard to turn", "hard_steering"],
+      "2": ["Steering wheel vibrates", "steering_vibration"],
+      "3": ["Vehicle pulls to one side", "vehicle_pulling"],
+      "4": ["Clunking or popping when turning", "turning_clunk"],
+      "5": ["Play or looseness in steering wheel", "steering_play"],
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "hard_steering": {
+    "title": "HARD STEERING WHEEL",
+    "solution": "Steering is difficult to turn.\n\nCAUSES:\n- Low power steering fluid\n- Failing power steering pump\n- Worn serpentine belt\n- Stiff steering shaft or joints\n\nACTION:\n1. Check power steering fluid level\n2. Inspect belt for wear/tension\n3. Bleed system if needed\n4. Test pump function",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "steering_vibration": {
+    "title": "STEERING WHEEL VIBRATION",
+    "solution": "Vibration in steering wheel usually indicates:\n\n- Tire imbalance\n- Wheel misalignment\n- Worn suspension components\n- Brake rotor imbalance\n\nACTION:\n- Balance tires\n- Get wheel alignment\n- Inspect suspension and brakes",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "vehicle_pulling": {
+    "title": "VEHICLE PULLS TO ONE SIDE",
+    "solution": "Car drifts or pulls strongly in one direction.\n\nCAUSES:\n- Wheel misalignment\n- Uneven tire pressure or wear\n- Brake issue (dragging caliper)\n- Worn suspension\n\nACTION:\n1. Check tire pressures\n2. Get wheel alignment\n3. Inspect brake system\n4. Check suspension components",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "turning_clunk": {
+    "title": "CLUNKING WHEN TURNING",
+    "solution": "Clunking or popping noise during turns indicates:\n\n- Worn CV joints (front-wheel drive)\n- Worn suspension bushings\n- Failing strut mounts\n- Worn sway bar links\n\nACTION:\n- Inspect CV axles for damage\n- Check suspension components\n- Professional inspection recommended",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "steering_play": {
+    "title": "LOOSE STEERING WHEEL / PLAY IN STEERING",
+    "solution": "Excessive play or looseness in steering wheel.\n\nCAUSES:\n- Worn tie rods\n- Steering shaft damage\n- Ball joint wear\n- Rack and pinion issues\n\nACTION:\n- Do not drive extensively\n- Get immediate alignment/inspection\n- Replace worn components",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "battery_light": {
+    "title": "BATTERY/CHARGING WARNING LIGHT",
+    "solution": "The battery light indicates charging system failure.\n\nCAUSES:\n- Faulty alternator\n- Bad battery\n- Loose/corroded battery connections\n- Broken serpentine belt\n\nACTION:\n1. Check battery terminals and clean if corroded\n2. Inspect serpentine belt\n3. Test alternator output\n4. Replace faulty components",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "abs_light": {
+    "title": "ABS (Anti-lock Brake System) LIGHT",
+    "solution": "ABS light indicates a problem with the anti-lock brake system.\n\nNOTE: Regular brakes still function, only ABS is disabled.\n\nCAUSES:\n- Faulty ABS sensor\n- ABS module issue\n- Wiring problems\n\nACTION:\n- Get diagnostic scan\n- Replace faulty sensors\n- Repair wiring if needed",
+    "emergency": false,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "airbag_light": {
+    "title": "AIRBAG WARNING LIGHT",
+    "solution": "Airbag light indicates a problem with the airbag/safety restraint system.\n\nSAFETY ISSUE: Airbags may not deploy in a crash.\n\nCAUSES:\n- Faulty airbag sensor\n- Damaged wiring\n- Seat belt pretensioner issue\n- Battery disconnect\n\nACTION:\n- Get diagnostic scan immediately\n- Do not ignore this light\n- Professional repair required",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "temp_light": {
+    "title": "TEMPERATURE WARNING LIGHT (OVERHEATING)",
+    "solution": "ENGINE OVERHEATING\n\nThe coolant is too hot. This is a critical issue.\n\nCAUSES:\n- Low coolant level\n- Faulty thermostat\n- Broken water pump\n- Radiator leak or blockage\n- Failing cooling fan\n\nIMMEDIATE ACTION:\n1. PULL OVER IMMEDIATELY\n2. Turn off AC, turn on heat (transfers heat away)\n3. DO NOT open radiator cap when hot\n4. Let engine cool\n5. Check coolant when cooled\n6. Call for tow if overheating continues",
+    "emergency": true,
+    "options": {
+      "9": ["Back to main menu", "start"],
+      "0": ["Exit", "exit"]
+    }
+  },
+  "exit": {
+    "title": "Exit",
+    "solution": "Thank you for using the troubleshooting assistant. Drive safely!",
+    "options": {}
+  }
+}
